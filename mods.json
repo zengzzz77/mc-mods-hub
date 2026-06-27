@@ -1526,5 +1526,397 @@
     "curseforge": "https://www.curseforge.com/minecraft/mc-mods/blame",
     "modrinth": "",
     "github": ""
+  },
+  {
+    "name": "VeinMiner",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/veinminer",
+    "modrinth": "https://modrinth.com/mod/veinminer",
+    "github": "https://github.com/portablejim/VeinMiner"
+  },
+  {
+    "name": "Ore Excavation",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ore-excavation",
+    "modrinth": "https://modrinth.com/mod/ore-excavation",
+    "github": ""
+  },
+  {
+    "name": "FTB Ultimine",
+    "category": "辅助/便捷",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ftb-ultimine",
+    "modrinth": "https://modrinth.com/mod/ftb-ultimine",
+    "github": "https://github.com/FTBTeam/FTB-Ultimine"
+  },
+  {
+    "name": "Diggus Maximus",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/diggus-maximus",
+    "modrinth": "https://modrinth.com/mod/diggus-maximus",
+    "github": ""
+  },
+  {
+    "name": "Lumber Axe",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lumber-axe",
+    "modrinth": "https://modrinth.com/mod/lumber-axe",
+    "github": ""
+  },
+  {
+    "name": "Tree Capitator",
+    "category": "辅助/便捷",
+    "versions": "1.5.2-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/treecapitator",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "FallingTree",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/falling-tree",
+    "modrinth": "https://modrinth.com/mod/falling-tree",
+    "github": "https://github.com/RakSrinaNa/FallingTree"
+  },
+  {
+    "name": "Staff of Traveling",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/staff-of-traveling",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "The Man From The Fog",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-man-from-the-fog",
+    "modrinth": "https://modrinth.com/mod/the-man-from-the-fog",
+    "github": ""
+  },
+  {
+    "name": "From The Fog",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/from-the-fog",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "The Conjurer",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-conjurer",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Cave Dweller",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cave-dweller",
+    "modrinth": "https://modrinth.com/mod/cave-dweller",
+    "github": ""
+  },
+  {
+    "name": "Cave Dweller Reimagined",
+    "category": "恐怖/惊悚",
+    "versions": "1.19-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cave-dweller-reimagined",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "The Wandering Spirit",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-wandering-spirit",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Eyes In The Darkness",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/eyes-in-the-darkness",
+    "modrinth": "https://modrinth.com/mod/eyes-in-the-darkness",
+    "github": ""
+  },
+  {
+    "name": "Scary MC",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/scary-mc",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Terrifying Mobs",
+    "category": "恐怖/惊悚",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/terrifying-mobs",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Bloodmoon",
+    "category": "恐怖/惊悚",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bloodmoon",
+    "modrinth": "https://modrinth.com/mod/bloodmoon",
+    "github": "https://github.com/Bladecoder/Bloodmoon"
+  },
+  {
+    "name": "Fear Night",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fear-night",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Mobs of Horrors",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mobs-of-horrors",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "The Boogeyman",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/the-boogeyman",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Scape and Run Parasites",
+    "category": "恐怖/惊悚",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/scape-and-run-parasites",
+    "modrinth": "",
+    "github": "https://github.com/Arcana-Studios/Scape-and-Run-Parasites"
+  },
+  {
+    "name": "Plasmo Voice",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/plasmo-voice",
+    "modrinth": "https://modrinth.com/mod/plasmo-voice",
+    "github": "https://github.com/plasmoapp/plasmo-voice"
+  },
+  {
+    "name": "Industrial Foregoing",
+    "category": "科技",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing",
+    "modrinth": "https://modrinth.com/mod/industrial-foregoing",
+    "github": "https://github.com/Buuz135/Industrial-Foregoing"
+  },
+  {
+    "name": "Cyclic",
+    "category": "科技",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/cyclic",
+    "modrinth": "https://modrinth.com/mod/cyclic",
+    "github": "https://github.com/Lothrazar/Cyclic"
+  },
+  {
+    "name": "OpenComputers",
+    "category": "科技",
+    "versions": "1.7.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/opencomputers",
+    "modrinth": "",
+    "github": "https://github.com/MightyPirates/OpenComputers"
+  },
+  {
+    "name": "Rats",
+    "category": "科技",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/rats",
+    "modrinth": "https://modrinth.com/mod/rats",
+    "github": ""
+  },
+  {
+    "name": "PneumaticCraft",
+    "category": "科技",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/pneumaticcraft-repressurized",
+    "modrinth": "https://modrinth.com/mod/pneumaticcraft",
+    "github": "https://github.com/TeamPneumatic/pnc-repressurized"
+  },
+  {
+    "name": "Endergetic Expansion",
+    "category": "冒险/RPG",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/endergetic",
+    "modrinth": "https://modrinth.com/mod/endergetic",
+    "github": "https://github.com/TeamAbnormals/Endergetic"
+  },
+  {
+    "name": "Infernal Expansion",
+    "category": "冒险/RPG",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/infernal-expansion",
+    "modrinth": "https://modrinth.com/mod/infernal-expansion",
+    "github": "https://github.com/TeamAbnormals/Infernal-Expansion"
+  },
+  {
+    "name": "Bosses of Mass Destruction",
+    "category": "冒险/RPG",
+    "versions": "1.12-1.20.1",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bosses-of-mass-destruction",
+    "modrinth": "https://modrinth.com/mod/bosses-of-mass-destruction",
+    "github": "https://github.com/CERBALL/Bosses-of-Mass-Destruction"
+  },
+  {
+    "name": "Catalyst",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.20.1",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/catalyst",
+    "modrinth": "https://modrinth.com/mod/catalyst",
+    "github": ""
+  },
+  {
+    "name": "Boss Tools",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/boss-tools",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Reliquary",
+    "category": "魔法",
+    "versions": "1.7.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/reliquary",
+    "modrinth": "https://modrinth.com/mod/reliquary",
+    "github": "https://github.com/P3pp3rF1y/Reliquary"
+  },
+  {
+    "name": "Witchery",
+    "category": "魔法",
+    "versions": "1.6.4-1.12.2",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/witchery",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Bewitchment",
+    "category": "魔法",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bewitchment",
+    "modrinth": "https://modrinth.com/mod/bewitchment",
+    "github": "https://github.com/MoriyaShiine/bewitchment"
+  },
+  {
+    "name": "Crimson Witch",
+    "category": "魔法",
+    "versions": "1.16-1.20.1",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/crimson-witch",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Chunk Animator",
+    "category": "优化性能",
+    "versions": "1.8-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/chunk-animator",
+    "modrinth": "https://modrinth.com/mod/chunk-animator",
+    "github": ""
+  },
+  {
+    "name": "Fadeless",
+    "category": "优化性能",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fadeless",
+    "modrinth": "https://modrinth.com/mod/fadeless",
+    "github": ""
+  },
+  {
+    "name": "Better Biome Blend",
+    "category": "优化性能",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/better-biome-blend",
+    "modrinth": "https://modrinth.com/mod/better-biome-blend",
+    "github": ""
+  },
+  {
+    "name": "Auto Third Person",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/auto-third-person",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Clear Despawn",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/clear-despawn",
+    "modrinth": "https://modrinth.com/mod/clear-despawn",
+    "github": ""
+  },
+  {
+    "name": "Death Backup",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/death-backup",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Sodium Extra",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium-extra",
+    "modrinth": "https://modrinth.com/mod/sodium-extra",
+    "github": "https://github.com/FlashyReese/sodium-extra-fabric"
+  },
+  {
+    "name": "More Overlays",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/more-overlays",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Dynamic Surroundings",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Sound Physics Remastered",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
+    "modrinth": "https://modrinth.com/mod/sound-physics-remastered",
+    "github": "https://github.com/henkelmax/sound-physics-remastered"
+  },
+  {
+    "name": "Presence Footsteps",
+    "category": "辅助/便捷",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/presence-footsteps",
+    "modrinth": "https://modrinth.com/mod/presence-footsteps",
+    "github": "https://github.com/S4BE/presence-footsteps"
+  },
+  {
+    "name": "Ambient Environment",
+    "category": "辅助/便捷",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ambient-environment",
+    "modrinth": "",
+    "github": ""
   }
 ]
