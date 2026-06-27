@@ -1918,5 +1918,1309 @@
     "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ambient-environment",
     "modrinth": "",
     "github": ""
+  },
+  {
+    "name": "BetterFPS",
+    "category": "优化性能",
+    "versions": "1.8-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/betterfps",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Performant",
+    "category": "优化性能",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/performant",
+    "modrinth": "https://modrinth.com/mod/performant",
+    "github": ""
+  },
+  {
+    "name": "FastWorkbench",
+    "category": "优化性能",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fastworkbench",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "FastFurnace",
+    "category": "优化性能",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fastfurnace",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "AI Improvements",
+    "category": "优化性能",
+    "versions": "1.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ai-improvements",
+    "modrinth": "",
+    "github": "https://github.com/BuiltBrokenModding/AI-Improvements"
+  },
+  {
+    "name": "Rubidium",
+    "category": "优化性能",
+    "versions": "1.16-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/rubidium",
+    "modrinth": "https://modrinth.com/mod/rubidium",
+    "github": ""
+  },
+  {
+    "name": "Canary",
+    "category": "优化性能",
+    "versions": "1.18-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/canary",
+    "github": ""
+  },
+  {
+    "name": "Radium",
+    "category": "优化性能",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Hydrogen",
+    "category": "优化性能",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/hydrogen",
+    "github": ""
+  },
+  {
+    "name": "Dynamic FPS",
+    "category": "优化性能",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/dynamic-fps",
+    "modrinth": "https://modrinth.com/mod/dynamic-fps",
+    "github": "https://github.com/juliand665/Dynamic-FPS"
+  },
+  {
+    "name": "Bobby",
+    "category": "优化性能",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bobby",
+    "modrinth": "https://modrinth.com/mod/bobby",
+    "github": ""
+  },
+  {
+    "name": "NoFog",
+    "category": "优化性能",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/nofog",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Advanced Rocketry",
+    "category": "科技",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/advanced-rocketry",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "BuildCraft",
+    "category": "科技",
+    "versions": "1.2.5-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/buildcraft",
+    "modrinth": "",
+    "github": "https://github.com/BuildCraft/BuildCraft"
+  },
+  {
+    "name": "Railcraft",
+    "category": "科技",
+    "versions": "1.4.7-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/railcraft",
+    "modrinth": "",
+    "github": "https://github.com/Railcraft/Railcraft"
+  },
+  {
+    "name": "Forestry",
+    "category": "科技",
+    "versions": "1.2.5-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/forestry",
+    "modrinth": "",
+    "github": "https://github.com/ForestryMC/ForestryMC"
+  },
+  {
+    "name": "Actually Additions",
+    "category": "科技",
+    "versions": "1.9-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/actually-additions",
+    "modrinth": "",
+    "github": "https://github.com/Ellpeck/ActuallyAdditions"
+  },
+  {
+    "name": "Simple Storage Network",
+    "category": "科技",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/simple-storage-network",
+    "modrinth": "https://modrinth.com/mod/simple-storage-network",
+    "github": ""
+  },
+  {
+    "name": "Compact Machines",
+    "category": "科技",
+    "versions": "1.7.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/compact-machines",
+    "modrinth": "https://modrinth.com/mod/compact-machines",
+    "github": "https://github.com/CompactMods/CompactMachines"
+  },
+  {
+    "name": "Woot",
+    "category": "科技",
+    "versions": "1.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/woot",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "More Observers",
+    "category": "科技",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Crafting Station",
+    "category": "科技",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Ars Magica 2",
+    "category": "魔法",
+    "versions": "1.7.10-1.12.2",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ars-magica-2",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Psi",
+    "category": "魔法",
+    "versions": "1.8-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/psi",
+    "modrinth": "https://modrinth.com/mod/psi",
+    "github": "https://github.com/VazkiiMods/Psi"
+  },
+  {
+    "name": "Wizard Hats",
+    "category": "魔法",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Spellbound",
+    "category": "魔法",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Mystical World",
+    "category": "魔法",
+    "versions": "1.12-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mystical-world",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Doomlike Dungeons",
+    "category": "冒险/RPG",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/doomlike-dungeons",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Roguelike Dungeons",
+    "category": "冒险/RPG",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/roguelike-dungeons",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Battle Towers",
+    "category": "冒险/RPG",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/battle-towers",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "MineColonies",
+    "category": "冒险/RPG",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/minecolonies",
+    "modrinth": "https://modrinth.com/mod/minecolonies",
+    "github": "https://github.com/ldtteam/minecolonies"
+  },
+  {
+    "name": "Ancient Warfare",
+    "category": "冒险/RPG",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ancient-warfare",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Mo' Creatures",
+    "category": "冒险/RPG",
+    "versions": "1.2.5-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mo-creatures",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Exotic Birds",
+    "category": "冒险/RPG",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/exotic-birds",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Animalium",
+    "category": "冒险/RPG",
+    "versions": "1.10-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Primitive Mobs",
+    "category": "冒险/RPG",
+    "versions": "1.7.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/primitive-mobs",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Lycanites Mobs",
+    "category": "冒险/RPG",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lycanites-mobs",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Special Mobs",
+    "category": "冒险/RPG",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/special-mobs",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Champions",
+    "category": "冒险/RPG",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/champions",
+    "modrinth": "https://modrinth.com/mod/champions",
+    "github": ""
+  },
+  {
+    "name": "Infernal Mobs",
+    "category": "冒险/RPG",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/infernal-mobs",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Carpenter's Blocks",
+    "category": "建筑",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/carpenters-blocks",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Ztones",
+    "category": "建筑",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ztones",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Bibliocraft",
+    "category": "建筑",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bibliocraft",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Realistic Paintings",
+    "category": "建筑",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Fairy Lights",
+    "category": "建筑",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/fairy-lights",
+    "modrinth": "https://modrinth.com/mod/fairy-lights",
+    "github": ""
+  },
+  {
+    "name": "Decocraft",
+    "category": "建筑",
+    "versions": "1.7.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/decocraft",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Varied Commodities",
+    "category": "建筑",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/varied-commodities",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Jam & Tea",
+    "category": "建筑",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Bee Friendly",
+    "category": "建筑",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Wall Jump",
+    "category": "建筑",
+    "versions": "1.12-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Better Crates",
+    "category": "存储管理",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Crate",
+    "category": "存储管理",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Barrels & Drums",
+    "category": "存储管理",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "CraftGuide",
+    "category": "辅助/便捷",
+    "versions": "1.2.5-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/craftguide",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Not Enough Items",
+    "category": "辅助/便捷",
+    "versions": "1.2.5-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/not-enough-items",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "TooManyItems",
+    "category": "辅助/便捷",
+    "versions": "1.1-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/toomanyitems",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Damage Indicators",
+    "category": "辅助/便捷",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/damage-indicators",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Status Effect HUD",
+    "category": "辅助/便捷",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/status-effect-hud",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Armor Status HUD",
+    "category": "辅助/便捷",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/armor-status-hud",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Potion Core",
+    "category": "辅助/便捷",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/potion-core",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Grappling Hook Mod",
+    "category": "辅助/便捷",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/grappling-hook-mod",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "SimpleHUD",
+    "category": "辅助/便捷",
+    "versions": "1.14-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "NetherPortalFix",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/netherportalfix",
+    "modrinth": "https://modrinth.com/mod/netherportalfix",
+    "github": ""
+  },
+  {
+    "name": "Mob Farms",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Experience Bottles",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "XP Storage",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xp-storage",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "GrowthCraft",
+    "category": "农业/食物",
+    "versions": "1.5.2-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/growthcraft",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "AppleMilkTea",
+    "category": "农业/食物",
+    "versions": "1.7.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/apple-milk-tea",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "AgriCraft",
+    "category": "农业/食物",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/agricraft",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Bonsai Trees",
+    "category": "农业/食物",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/bonsai-trees",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "MapWriter",
+    "category": "地图/迷你地图",
+    "versions": "1.4.7-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mapwriter",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "VoxelMap",
+    "category": "地图/迷你地图",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/voxelmap",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Rei's Minimap",
+    "category": "地图/迷你地图",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/reis-minimap",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Friends Mod",
+    "category": "社交/多人",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Chocapic13 Shaders",
+    "category": "社交/多人",
+    "versions": "1.12-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Herobrine",
+    "category": "恐怖/惊悚",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/herobrine",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Mutant Creatures",
+    "category": "恐怖/惊悚",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/mutant-creatures",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Ender Zoo",
+    "category": "恐怖/惊悚",
+    "versions": "1.7.10-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/ender-zoo",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Hostile Animals",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Nightmare",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Creepy Zombies",
+    "category": "恐怖/惊悚",
+    "versions": "1.12-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Zombie Awareness",
+    "category": "武器/装备",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/zombie-awareness",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Weapon Mod",
+    "category": "武器/装备",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/weapon-mod",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Flan's Mod",
+    "category": "武器/装备",
+    "versions": "1.2.5-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/flans-mod",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Techguns",
+    "category": "武器/装备",
+    "versions": "1.12-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/techguns",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Vic's Modern Warfare",
+    "category": "武器/装备",
+    "versions": "1.12-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/vics-modern-warfare",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Minecraft Comes Alive",
+    "category": "武器/装备",
+    "versions": "1.6.4-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Better Animals Plus",
+    "category": "武器/装备",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/betteranimalsplus",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Project Red",
+    "category": "红石/机械",
+    "versions": "1.5.2-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/project-red",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "RedLogic",
+    "category": "红石/机械",
+    "versions": "1.4.7-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/redlogic",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "MineFactory Reloaded",
+    "category": "红石/机械",
+    "versions": "1.4.7-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/minefactory-reloaded",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Ender IO Conduits",
+    "category": "红石/机械",
+    "versions": "1.12-1.20.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Integrated Dynamics",
+    "category": "红石/机械",
+    "versions": "1.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/integrated-dynamics",
+    "modrinth": "https://modrinth.com/mod/integrated-dynamics",
+    "github": ""
+  },
+  {
+    "name": "Integrated Tunnels",
+    "category": "红石/机械",
+    "versions": "1.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Cable Tiers",
+    "category": "红石/机械",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "ATB",
+    "category": "世界生成",
+    "versions": "1.12-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Streams",
+    "category": "世界生成",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/streams",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Futuristic",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Lost Cities",
+    "category": "世界生成",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/lost-cities",
+    "modrinth": "https://modrinth.com/mod/lost-cities",
+    "github": ""
+  },
+  {
+    "name": "Wild World",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "SEUS Shaders",
+    "category": "光影/材质",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "BSL Shaders",
+    "category": "光影/材质",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Complementary Shaders",
+    "category": "光影/材质",
+    "versions": "1.12-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/complementary-shaders",
+    "github": ""
+  },
+  {
+    "name": "Continuum Shaders",
+    "category": "光影/材质",
+    "versions": "1.12-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Sildur's Shaders",
+    "category": "光影/材质",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/sildurs-shaders",
+    "github": ""
+  },
+  {
+    "name": "KUDA Shaders",
+    "category": "光影/材质",
+    "versions": "1.7.10-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "VoidShader",
+    "category": "光影/材质",
+    "versions": "1.12-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Hats Mod",
+    "category": "娱乐/趣味",
+    "versions": "1.4.7-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/hats",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "More Shoes",
+    "category": "娱乐/趣味",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Bedrock Ify",
+    "category": "娱乐/趣味",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Cracker's Mod",
+    "category": "娱乐/趣味",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Pam's Get All The Seeds",
+    "category": "娱乐/趣味",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Traveller's Backpack",
+    "category": "存储管理",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack",
+    "modrinth": "https://modrinth.com/mod/travelers-backpack",
+    "github": ""
+  },
+  {
+    "name": "Backpacked",
+    "category": "存储管理",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/backpacked",
+    "modrinth": "https://modrinth.com/mod/backpacked",
+    "github": ""
+  },
+  {
+    "name": "Better End Cities",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Epic Knights",
+    "category": "武器/装备",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/epic-knights",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Medieval Weapons",
+    "category": "武器/装备",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/medieval-weapons",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Dungeon Tactics",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Get To The Top",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Creeper Overhaul",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/creeper-overhaul",
+    "modrinth": "https://modrinth.com/mod/creeper-overhaul",
+    "github": ""
+  },
+  {
+    "name": "Savage Ender Dragon",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Dragon Mounts",
+    "category": "冒险/RPG",
+    "versions": "1.6.4-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/dragon-mounts",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Dragon Survival",
+    "category": "冒险/RPG",
+    "versions": "1.12-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Wyrmroost",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.20.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/wyrmroost",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Fruitful",
+    "category": "农业/食物",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Straw Goblins",
+    "category": "农业/食物",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Culinary Construct",
+    "category": "农业/食物",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Abnormals Delight",
+    "category": "农业/食物",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/abnormals-delight",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Mini Cozy",
+    "category": "建筑",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Functional Storage",
+    "category": "存储管理",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/functional-storage",
+    "modrinth": "https://modrinth.com/mod/functional-storage",
+    "github": ""
+  },
+  {
+    "name": "Pretty Beaches",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Elevator Mod",
+    "category": "辅助/便捷",
+    "versions": "1.12-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/elevator-mod",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Better Combat",
+    "category": "武器/装备",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/better-combat",
+    "modrinth": "https://modrinth.com/mod/better-combat",
+    "github": ""
+  },
+  {
+    "name": "Vampirism",
+    "category": "恐怖/惊悚",
+    "versions": "1.10-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/vampirism",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Werewolves",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/werewolves",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Cannibalism",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Demented",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Spectral",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Caverns & Chasms",
+    "category": "冒险/RPG",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Barred",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Echoing Souls",
+    "category": "恐怖/惊悚",
+    "versions": "1.19-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Lurker",
+    "category": "恐怖/惊悚",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Tidal Towns",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Noisium",
+    "category": "世界生成",
+    "versions": "1.18-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/noisium",
+    "github": ""
+  },
+  {
+    "name": "Terralith",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/terralith",
+    "modrinth": "https://modrinth.com/mod/terralith",
+    "github": ""
+  },
+  {
+    "name": "Amplified Nether",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Amplified End",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Incendium",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/incendium",
+    "github": ""
+  },
+  {
+    "name": "Nullscape",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/nullscape",
+    "github": ""
+  },
+  {
+    "name": "Deep Dark",
+    "category": "世界生成",
+    "versions": "1.19-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Cave Enhancements",
+    "category": "世界生成",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Bedrockify",
+    "category": "娱乐/趣味",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Eating Animation",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/eating-animation",
+    "modrinth": "https://modrinth.com/mod/eating-animation",
+    "github": ""
+  },
+  {
+    "name": "Animatica",
+    "category": "优化性能",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/animatica",
+    "github": ""
+  },
+  {
+    "name": "Better Days",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Better Tridents",
+    "category": "武器/装备",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Villager",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Better Villagers",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Easy Villagers",
+    "category": "辅助/便捷",
+    "versions": "1.14-1.21.4",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/easy-villagers",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Trade Cycling",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Villager Hats",
+    "category": "辅助/便捷",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "Let's Do!",
+    "category": "科技/辅助",
+    "versions": "1.16-1.21.4",
+    "curseforge": "",
+    "modrinth": "",
+    "github": ""
+  },
+  {
+    "name": "ImmediatelyFast",
+    "category": "优化性能",
+    "versions": "1.18-1.21.4",
+    "curseforge": "",
+    "modrinth": "https://modrinth.com/mod/immediatelyfast",
+    "github": ""
   }
 ]
